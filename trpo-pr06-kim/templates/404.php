@@ -1,0 +1,2 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>404</title></head>
+<body style="font:16px Arial;max-width:700px;margin:50px auto"><h1>404 — страница не найдена</h1><p>Такой страницы нет.</p><a href="index.php">На главную</a></body></html>
